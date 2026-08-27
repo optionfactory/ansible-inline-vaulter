@@ -5,6 +5,9 @@ edition = "2021"
 authors = ["Enrico Falanga <enrico.falanga@optionfactory.net>"]
 description = "View or edit secret properties using Ansible inline vaulting."
 license = "GPL-3"
+repository = "https://github.com/optionfactory/ansible-inline-vaulter"
+keywords = ["ansible", "cli"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 clap = { version = "4.6.6", features = ["derive"] }
