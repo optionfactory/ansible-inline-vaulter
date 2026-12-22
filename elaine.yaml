@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/optionfactory/elaine/refs/heads/master/schema/elaine-v1.schema.json
 schema_version: 1
-name: ansible-online-vulter
+name: ansible-inline-vaulter
 type: tool
 lifecycle: active
 tier: tier3
